@@ -37,4 +37,4 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 If you have any questions about this Privacy Policy, feel free to contact us:
 
-**Email:** youremail@gmail.com
+**Email:** gokemrecan1@gmail.com
